@@ -38,8 +38,8 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "fontkit": "^2.0.4",
-    "playwright-core": "^1.63.0",
+    "fontkit": "^3.0.0",
+    "playwright-core": "^1.65.1",
     "typescript": "^7.0.2"
   }
 }
